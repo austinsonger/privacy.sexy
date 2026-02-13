@@ -41,7 +41,7 @@
     "electron-progressbar": "^2.2.1",
     "electron-updater": "^6.2.1",
     "file-saver": "^2.0.5",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.1.1",
     "vue": "^3.4.32"
   },
   "devDependencies": {
@@ -68,7 +68,7 @@
     "eslint-plugin-vue": "^9.27.0",
     "eslint-plugin-vuejs-accessibility": "^2.4.0",
     "jsdom": "^24.1.0",
-    "markdownlint-cli": "^0.41.0",
+    "markdownlint-cli": "^0.47.0",
     "postcss": "^8.4.39",
     "remark-cli": "^12.0.1",
     "remark-lint-no-dead-urls": "^1.1.0",
